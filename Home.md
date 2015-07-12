@@ -4,4 +4,4 @@ This wiki is for the Republic of Techies' (RoT) group project. It will serve as 
 
 1. [Requirements](https://github.com/antimeme/rotpi/wiki/1.1-Requirements)
 2. [Design](https://github.com/antimeme/rotpi/wiki/1.2.-Design)
-3. [Ideas Parking Lot](https://github.com/antimeme/rotpi/wiki/1.3-Ideas-Parking-Lot)
+3. [Notes](https://github.com/antimeme/rotpi/wiki/1.3-Notes)
