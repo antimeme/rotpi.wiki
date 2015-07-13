@@ -1,7 +1,7 @@
 <table border="1" style="width:100%">
   <tr>
     <td>Number</td>
-    <td>Task Description</td
+    <td>Task Description</td>
     <td>Assignee</td>	
     <td>Due Date</td>
   </tr>
