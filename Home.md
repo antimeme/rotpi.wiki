@@ -4,5 +4,5 @@ This wiki is for the Republic of Techies' (RoT) group project. It will serve as 
 
 1. [Requirements](https://github.com/antimeme/rotpi/wiki/1.-Requirements)
 2. [Design](https://github.com/antimeme/rotpi/wiki/2.-Design)
-3. [Tasks](https://github.com/antimeme/rotpi/issues/1)
+3. [Tasks](https://github.com/antimeme/rotpi/issues)
 4. [Notes](https://github.com/antimeme/rotpi/wiki/4.-Notes)
