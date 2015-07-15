@@ -2,7 +2,7 @@ Jorge, can you elaborate about what you mean in the requirements page by configu
 
 Mike, I'm sure that there are going to be certain properties in your client that you want to configure, like text color. You shouldn't hardwire that into the code. The client's code should read the configuration file for the RGB value of the text color. Likewise, there are going to be certain properties in the server (like turning on or off logging) that you want to configure from a file.
 
-    I'm OK with JSON. Here is an example of JSON versus XML:
+I'm OK with JSON. Here is an example of JSON versus XML:
 
     JSON:
 
